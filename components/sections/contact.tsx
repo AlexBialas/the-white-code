@@ -1,7 +1,7 @@
 const contactAreas = [
   {
     number: "01",
-    title: "Software Development",
+    title: "Websites & Applications",
   },
   {
     number: "02",
@@ -9,7 +9,7 @@ const contactAreas = [
   },
   {
     number: "03",
-    title: "Business Intelligence & Security",
+    title: "Data & Security",
   },
 ];
 
@@ -17,86 +17,96 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="relative overflow-hidden bg-[#10100f] px-6 py-28 text-[#f4f3ef] md:px-12 lg:px-20"
+      className="bg-[#f4f3ef] px-6 py-24 text-[#191917] sm:px-10 lg:px-16 lg:py-28"
     >
-      <div className="pointer-events-none absolute -right-40 top-0 h-[500px] w-[500px] rounded-full bg-[#c8b99a]/[0.07] blur-[140px]" />
+      <div className="mx-auto max-w-[1400px]">
+        {/* SECTION LABEL */}
+        <div className="mb-12 flex items-center gap-3">
+          <span className="h-px w-8 bg-[#a99570]" />
 
-      <div className="relative mx-auto max-w-7xl">
-        <div className="mb-16 flex items-center gap-4">
-          <span className="h-px w-10 bg-[#c8b99a]" />
-          <span className="text-xs uppercase tracking-[0.3em] text-[#c8b99a]">
-            Start a conversation
+          <span className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#8b795b]">
+            Get in touch
           </span>
         </div>
 
-        <div className="grid gap-16 lg:grid-cols-[1.4fr_0.6fr] lg:items-end">
+        {/* MAIN CONTENT */}
+        <div className="grid gap-14 lg:grid-cols-[1.3fr_0.7fr] lg:items-end lg:gap-20">
+          {/* LEFT */}
           <div>
-            <p className="mb-6 text-sm text-white/50">
-              Have a project in mind?
+            <p className="mb-6 text-sm text-[#77736a]">
+              Have an idea or a project in mind?
             </p>
 
-            <h2 className="max-w-4xl text-5xl font-light leading-[1.08] tracking-tight md:text-7xl">
-              Let&apos;s build
+            <h2 className="max-w-4xl text-[clamp(3rem,6vw,6rem)] font-medium leading-[0.98] tracking-[-0.07em]">
+              Let&apos;s make
               <br />
-              something
-              <span className="font-serif italic text-[#c8b99a]">
-                {" "}meaningful.
+              it happen
+              <span className="font-serif font-normal italic text-[#a99570]">
+                .
               </span>
             </h2>
 
-            <p className="mt-8 max-w-xl text-base leading-8 text-white/55">
-              Whether you need a digital product, smarter business processes
-              or a data-driven solution, let&apos;s explore what technology
-              can do for your business.
+            <p className="mt-7 max-w-lg text-sm leading-8 text-[#77736a] sm:text-base">
+              Tell me what you are looking to build, improve or automate. We can
+              discuss your idea and find the right technical solution for your
+              business.
             </p>
 
+            {/* EMAIL CTA */}
             <a
-              href="https://www.linkedin.com/in/a-bialas-full-stack"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group mt-10 inline-flex items-center gap-5 border border-[#c8b99a]/60 px-7 py-4 text-sm transition-all duration-300 hover:bg-[#c8b99a] hover:text-[#10100f]"
+              href="mailto:hello@thewhitecode.studio?subject=Project%20inquiry%20-%20THE%20WHITE%20CODE"
+              className="group mt-9 inline-flex min-h-[60px] w-full max-w-md items-center justify-between gap-6 bg-[#191917] px-7 py-4 text-white transition-colors duration-300 hover:bg-[#a99570]"
             >
-              Discuss your project
+              <span className="text-[11px] font-bold uppercase tracking-[0.12em] text-white">
+                Discuss your project
+              </span>
 
-              <span className="text-lg transition-transform duration-300 group-hover:translate-x-1">
-                →
+              <span className="text-xl text-[#c8b99a] transition-transform duration-300 group-hover:translate-x-1">
+                ↗
               </span>
             </a>
           </div>
 
-          <div className="border-t border-white/15 pt-8 lg:border-t-0 lg:pt-0">
-            <p className="mb-8 text-xs uppercase tracking-[0.25em] text-white/40">
-              What we can help with
+          {/* RIGHT */}
+          <div className="border-t border-[#191917]/15 pt-8 lg:pb-2">
+            <p className="mb-8 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8b795b]">
+              Areas of expertise
             </p>
 
             <div>
               {contactAreas.map((area) => (
                 <div
                   key={area.number}
-                  className="flex items-center gap-5 border-t border-white/10 py-6 last:border-b"
+                  className="grid grid-cols-[45px_1fr] items-center border-t border-[#191917]/15 py-6 last:border-b"
                 >
-                  <span className="text-xs text-[#c8b99a]">
+                  <span className="text-[10px] tracking-wider text-[#a99570]">
                     {area.number}
                   </span>
 
-                  <span className="text-sm text-white/75">
+                  <span className="text-base font-medium tracking-tight sm:text-lg">
                     {area.title}
                   </span>
                 </div>
               ))}
             </div>
 
-            <p className="mt-8 text-xs leading-6 text-white/35">
+            <p className="mt-8 text-xs leading-6 text-[#77736a]">
               Independent technology studio.
               <br />
-              Working with businesses across Europe.
+              Based in Germany · Working across Europe.
             </p>
           </div>
         </div>
 
-        <div className="mt-28 flex flex-col justify-between gap-4 border-t border-white/10 pt-6 text-[10px] uppercase tracking-[0.25em] text-white/35 sm:flex-row">
-          <span>THE WHITE CODE</span>
-          <span>Good ideas deserve great technology.</span>
+        {/* BOTTOM LINE */}
+        <div className="mt-24 flex flex-col justify-between gap-3 border-t border-[#191917]/15 pt-6 sm:flex-row sm:items-center">
+          <span className="text-[9px] font-semibold uppercase tracking-[0.18em] text-[#77736a]">
+            THE WHITE CODE
+          </span>
+
+          <span className="text-[9px] uppercase tracking-[0.15em] text-[#99958b]">
+            By Aleksandra Białas · Founder & Software Engineer
+          </span>
         </div>
       </div>
     </section>

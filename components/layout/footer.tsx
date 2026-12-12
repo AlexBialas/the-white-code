@@ -2,7 +2,6 @@ import Link from "next/link";
 
 const footerLinks = [
   { label: "Services", href: "#services" },
-  { label: "Solutions", href: "#solutions" },
   { label: "Projects", href: "#projects" },
   { label: "About", href: "#about" },
   { label: "Contact", href: "#contact" },
@@ -10,83 +9,64 @@ const footerLinks = [
 
 export default function Footer() {
   return (
-    <footer className="bg-[#0b0b0a] px-6 pb-8 pt-16 text-[#f4f3ef] md:px-12 lg:px-20">
-      <div className="mx-auto max-w-7xl">
-        <div className="grid gap-14 border-b border-white/10 pb-16 md:grid-cols-2 lg:grid-cols-[1.4fr_0.7fr_0.9fr]">
+    <footer className="bg-[#191917] px-6 py-10 text-[#f4f3ef] sm:px-10 lg:px-16">
+      <div className="mx-auto max-w-[1400px]">
+        {/* MAIN FOOTER */}
+        <div className="flex flex-col gap-8 border-b border-white/10 pb-8 md:flex-row md:items-center md:justify-between">
           {/* BRAND */}
-          <div>
-            <Link href="/" className="inline-flex items-center gap-3">
-              <span className="flex h-10 w-10 items-center justify-center border border-[#c8b99a]/60 text-lg font-light text-[#c8b99a]">
-                W
-              </span>
+          <Link href="/" className="group inline-flex w-fit flex-col">
+            <span className="text-[17px] font-medium tracking-[0.2em]">
+              THE WHITE CODE
+              <span className="text-[#a99570]">.</span>
+            </span>
 
-              <span>
-                <span className="block text-sm tracking-[0.22em]">
-                  THE WHITE CODE
-                </span>
-
-                <span className="mt-1 block text-[9px] tracking-[0.3em] text-white/40">
-                  TECHNOLOGY STUDIO
-                </span>
-              </span>
-            </Link>
-
-            <p className="mt-7 max-w-sm text-sm leading-7 text-white/45">
-              Independent technology studio creating digital products,
-              intelligent systems and meaningful business solutions.
-            </p>
-          </div>
+            <span className="mt-1 text-[8px] uppercase tracking-[0.3em] text-white/40">
+              Independent Technology Studio
+            </span>
+          </Link>
 
           {/* NAVIGATION */}
-          <div>
-            <h3 className="mb-6 text-[10px] uppercase tracking-[0.25em] text-[#c8b99a]">
-              Navigation
-            </h3>
-
-            <ul className="space-y-4">
+          <nav aria-label="Footer navigation">
+            <ul className="flex flex-wrap gap-x-7 gap-y-3">
               {footerLinks.map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-sm text-white/55 transition-colors hover:text-[#c8b99a]"
+                    className="text-xs text-white/55 transition-colors duration-300 hover:text-[#c8b99a]"
                   >
                     {link.label}
                   </Link>
                 </li>
               ))}
             </ul>
-          </div>
+          </nav>
 
-          {/* CONNECT */}
-          <div>
-            <h3 className="mb-6 text-[10px] uppercase tracking-[0.25em] text-[#c8b99a]">
-              Connect
-            </h3>
-
-            <a
-              href="https://www.linkedin.com/in/a-bialas-full-stack"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-sm text-white/55 transition-colors hover:text-[#c8b99a]"
-            >
-              LinkedIn ↗
-            </a>
-
-            <p className="mt-6 text-sm leading-7 text-white/40">
-              Working with businesses
-              <br />
-              across Germany and Europe.
-            </p>
-          </div>
+          {/* LINKEDIN */}
+          <a
+            href="https://www.linkedin.com/in/a-bialas-full-stack"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex w-fit items-center gap-2 text-xs text-white/55 transition-colors duration-300 hover:text-[#c8b99a]"
+          >
+            LinkedIn
+            <span className="text-[#a99570]">↗</span>
+          </a>
         </div>
 
         {/* BOTTOM BAR */}
-        <div className="flex flex-col justify-between gap-4 pt-7 text-[10px] uppercase tracking-[0.18em] text-white/30 sm:flex-row">
-          <span>© 2026 THE WHITE CODE</span>
+        <div className="flex flex-col justify-between gap-4 pt-6 sm:flex-row sm:items-center">
+          <span className="text-[9px] uppercase tracking-[0.16em] text-white/35">
+            © 2026 THE WHITE CODE · BY ALEKSANDRA BIAŁAS
+          </span>
 
-          <span>Independent Technology Studio</span>
+          <span className="text-[9px] uppercase tracking-[0.16em] text-white/35">
+            Germany · Europe
+          </span>
 
-          <Link href="#" className="transition-colors hover:text-[#c8b99a]">
+          <Link
+            href="#"
+            className="w-fit text-[9px] uppercase tracking-[0.16em] text-white/45 transition-colors hover:text-[#c8b99a]"
+          >
             Back to top ↑
           </Link>
         </div>
