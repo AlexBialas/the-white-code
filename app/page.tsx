@@ -12,7 +12,6 @@ export default function Home() {
       <Navbar />
       <Hero />
       <Services />
-      <Solutions />
       <Projects />
       <Contact />
       <Footer />
