@@ -1,40 +1,28 @@
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 
 const services = [
   {
     number: "01",
-    title: "Websites",
-    description:
-      "Professional websites that make your business stand out and turn visitors into customers.",
-    examples: "Business websites · Landing pages · E-commerce · Portfolios",
+    key: "websites",
   },
   {
     number: "02",
-    title: "Web Applications",
-    description:
-      "Custom-built applications and digital platforms designed around the way your business works.",
-    examples:
-      "Custom applications · Internal systems · Client portals · Business platforms",
+    key: "applications",
   },
   {
     number: "03",
-    title: "Automation & Integration",
-    description:
-      "Connected systems and automated workflows that reduce manual work and save valuable time.",
-    examples:
-      "Process automation · API integration · System connections · Workflow optimization",
+    key: "automation",
   },
   {
     number: "04",
-    title: "Data & Security",
-    description:
-      "Clear business insights and security-focused solutions that help protect your digital operations.",
-    examples:
-      "Business dashboards · Data analytics · Identity & Access Management · Application Security",
+    key: "data",
   },
-];
+] as const;
 
 export default function Services() {
+  const t = useTranslations("Services");
+
   return (
     <section
       id="services"
@@ -48,24 +36,22 @@ export default function Services() {
               <span className="h-px w-8 bg-[#a99570]" />
 
               <span className="text-[10px] font-semibold uppercase tracking-[0.24em] text-[#8b795b]">
-                What we do
+                {t("eyebrow")}
               </span>
             </div>
 
             <h2 className="max-w-3xl text-[clamp(2.8rem,5.5vw,5.5rem)] font-medium leading-[0.98] tracking-[-0.065em]">
-              Digital solutions.
+              {t("title").split(".")[0]}.
               <br />
               <span className="font-serif font-normal italic text-[#a99570]">
-                Built for your business.
+                {t("title").split(".").slice(1).join(".").trim()}
               </span>
             </h2>
           </div>
 
           <div className="max-w-md lg:justify-self-end">
             <p className="text-sm leading-8 text-[#69675f] sm:text-base">
-              From your first business website to custom applications and
-              connected systems. We turn your ideas and business challenges into
-              practical digital solutions.
+              {t("description")}
             </p>
           </div>
         </div>
@@ -86,17 +72,17 @@ export default function Services() {
               {/* TITLE */}
               <div>
                 <h3 className="text-2xl font-medium tracking-[-0.045em] transition-colors duration-300 group-hover:text-[#a99570] sm:text-3xl lg:text-4xl">
-                  {service.title}
+                  {t(`items.${service.key}.title`)}
                 </h3>
 
                 <p className="mt-3 text-xs leading-6 text-[#8b795b] sm:text-sm">
-                  {service.examples}
+                  {t(`items.${service.key}.examples`)}
                 </p>
               </div>
 
               {/* DESCRIPTION */}
               <p className="max-w-lg text-sm leading-7 text-[#77736a]">
-                {service.description}
+                {t(`items.${service.key}.description`)}
               </p>
 
               {/* ARROW */}
@@ -111,11 +97,11 @@ export default function Services() {
         <div className="mt-16 grid gap-8 border-t border-[#191917]/15 pt-10 lg:grid-cols-2 lg:gap-12">
           <div>
             <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#a99570]">
-              Have a project in mind?
+              {t("ctaTitle")}
             </span>
 
             <h3 className="mt-4 max-w-xl text-3xl font-medium leading-tight tracking-[-0.05em] sm:text-4xl">
-              Let&apos;s find the right solution for your business.
+              {t("ctaDescription")}
             </h3>
           </div>
 
@@ -125,7 +111,7 @@ export default function Services() {
               className="group inline-flex min-h-[60px] w-full max-w-md items-center justify-between gap-8 border border-[#191917] bg-[#191917] px-7 py-4 text-white transition-all duration-300 hover:border-[#a99570] hover:bg-[#a99570]"
             >
               <span className="text-[11px] font-bold uppercase tracking-[0.12em] text-white">
-                Book a consultation
+                {t("ctaButton")}
               </span>
 
               <span className="text-xl text-[#c8b99a] transition-transform duration-300 group-hover:translate-x-1">
@@ -142,7 +128,7 @@ export default function Services() {
           </span>
 
           <span className="text-[9px] uppercase tracking-[0.15em] text-[#99958b]">
-            Independent Technology Studio · Germany
+            {t("footerNote")}
           </span>
         </div>
       </div>

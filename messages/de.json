@@ -1,0 +1,148 @@
+{
+  "Metadata": {
+    "title": "THE WHITE CODE | Independent Technology Studio",
+    "description": "Unabhängiges Technologiestudio von Aleksandra Białas. Softwareentwicklung, Webanwendungen, Automatisierung, Integration und sichere digitale Lösungen."
+  },
+  "Navbar": {
+    "services": "Leistungen",
+    "projects": "Projekte",
+    "about": "Über mich",
+    "contact": "Kontakt",
+    "menu": "Menü",
+    "close": "Schließen"
+  },
+  "Hero": {
+    "eyebrow": "Independent Technology Studio",
+    "location": "Deutschland / Europa / Weltweit",
+    "headline": "Technologie. Entwickelt für die Zukunft.",
+    "description": "Wir konzipieren und entwickeln durchdachte digitale Lösungen, mit denen Unternehmen intelligenter arbeiten, ihre Abläufe optimieren und nachhaltig wachsen können.",
+    "primaryCta": "Gespräch beginnen",
+    "secondaryCta": "Leistungen entdecken",
+    "signature": "Founder & Software Engineer",
+    "visualTitle": "THE WHITE CODE",
+    "visualSubtitle": "DIGITAL INFRASTRUCTURE",
+    "tagline": "Technologie mit Anspruch.",
+    "headlineStart": "Technologie,",
+    "headlineAccent": "entwickelt",
+    "headlineEnd": "für das, was kommt."
+  },
+  "Services": {
+    "eyebrow": "Was wir tun",
+    "title": "Digitale Lösungen. Für Ihr Unternehmen entwickelt.",
+    "description": "Von der ersten Idee bis zur fertigen Lösung verbinden wir Softwareentwicklung mit praktischem Denken und moderner Technologie.",
+    "items": {
+      "websites": {
+        "title": "Websites",
+        "description": "Moderne, responsive Websites, die Ihre Marke präsentieren und Besucher in Kunden verwandeln.",
+        "examples": "Unternehmenswebsites · Landingpages · Portfolio-Websites"
+      },
+      "applications": {
+        "title": "Webanwendungen",
+        "description": "Individuelle Webanwendungen, die Prozesse vereinfachen, Informationen vernetzen und den Geschäftsalltag unterstützen.",
+        "examples": "Business-Anwendungen · Kundenportale · Interne Systeme"
+      },
+      "automation": {
+        "title": "Automatisierung & Integration",
+        "description": "Vernetzte Systeme und automatisierte Workflows, die wiederkehrende Aufgaben reduzieren und die Effizienz steigern.",
+        "examples": "API-Integrationen · Workflow-Automatisierung · Systemverbindungen"
+      },
+      "data": {
+        "title": "Daten & Sicherheit",
+        "description": "Übersichtliche Datenlösungen und sicherheitsorientierte Systeme für bessere Entscheidungen und verantwortungsvolles Zugriffsmanagement.",
+        "examples": "Dashboards · Datenmanagement · IAM · Application Security"
+      }
+    },
+    "ctaTitle": "Sie haben ein Projekt im Kopf?",
+    "ctaDescription": "Lassen Sie uns die passende Lösung für Ihr Unternehmen finden.",
+    "ctaButton": "Beratung vereinbaren",
+    "footerNote": "Independent Technology Studio · Deutschland"
+  },
+  "Projects": {
+    "eyebrow": "Portfolio / 2026—2027",
+    "title": "Ausgewählte Projekte",
+    "titleStart": "Ausgewählte",
+    "titleAccent": "Projekte.",
+    "sectionDescription": "Digitale Erlebnisse und Softwarekonzepte an der Schnittstelle von Technologie, Design und Business.",
+    "projectLabel": "PROJEKT",
+    "previous": "Vorheriges Projekt",
+    "next": "Nächstes Projekt",
+    "technology": "Technologien",
+    "category": "Kategorie",
+    "showProject": "Projekt anzeigen",
+    "status": {
+      "hr": "IN ENTWICKLUNG",
+      "lampka": "KONZEPT",
+      "wedding": "IN ENTWICKLUNG"
+    },
+    "items": {
+      "hr": {
+        "title": "HR Access Management",
+        "category": "HR-Technologie",
+        "description": "Ein Konzept für ein strukturiertes HR-Onboarding- und Zugriffsmanagementsystem, das Mitarbeiterprozesse mit rollenbasierten Zugriffsabläufen verbindet."
+      },
+      "lampka": {
+        "title": "Lampka Beauty",
+        "category": "Beauty & E-Commerce",
+        "description": "Ein digitales Markenkonzept für ein Beauty-Unternehmen mit einer anspruchsvollen visuellen Identität und einem klaren, intuitiven Online-Erlebnis."
+      },
+      "wedding": {
+        "title": "Andzia Wedding",
+        "category": "Web Experience",
+        "description": "Ein personalisiertes Hochzeitswebsite-Konzept, das Editorial Design, Veranstaltungsinformationen und ein interaktives Gästeerlebnis verbindet."
+      }
+    },
+    "preview": {
+      "overview": "Übersicht",
+      "employees": "Mitarbeiter",
+      "onboarding": "Onboarding",
+      "access": "Zugriff",
+      "workspace": "Arbeitsbereich",
+      "administration": "Administration",
+      "peopleOverview": "Mitarbeiterübersicht",
+      "workflowOverview": "Workflow-Übersicht",
+      "conceptPreview": "KONZEPTVORSCHAU",
+      "employeeOnboarding": "Mitarbeiter-Onboarding",
+      "accessManagement": "Zugriffsverwaltung",
+      "hrProcesses": "HR-Prozesse",
+      "about": "Über uns",
+      "services": "Leistungen",
+      "contact": "Kontakt",
+      "menu": "Menü",
+      "beautyEyebrow": "Schönheit ist persönlich",
+      "yourBeauty": "Deine Schönheit.",
+      "yourMoment": "Dein Moment.",
+      "beautyDescription": "Ein durchdachtes digitales Erlebnis für eine moderne Beauty-Marke.",
+      "discoverMore": "Mehr entdecken",
+      "ourWedding": "Unsere Hochzeit",
+      "togetherWithLove": "Gemeinsam aus Liebe",
+      "celebrateWithYou": "Wir freuen uns darauf, mit euch zu feiern."
+    }
+  },
+  "Contact": {
+    "eyebrow": "Kontakt",
+    "title": "Sie haben eine Idee oder ein Projekt?",
+    "headline": "Lassen Sie es uns umsetzen.",
+    "description": "Erzählen Sie mir, woran Sie arbeiten. Gemeinsam besprechen wir, wie Technologie Ihr Unternehmen voranbringen kann.",
+    "button": "Projekt besprechen",
+    "linkedin": "Oder vernetzen Sie sich auf LinkedIn",
+    "expertiseTitle": "Kompetenzbereiche",
+    "expertise": {
+      "web": "Websites & Anwendungen",
+      "automation": "Automatisierung & Integration",
+      "data": "Daten & Sicherheit"
+    },
+    "location": "Deutschland / Europa",
+    "signature": "Von Aleksandra Białas · Founder & Software Engineer"
+  },
+  "Footer": {
+    "description": "Independent Technology Studio",
+    "services": "Leistungen",
+    "projects": "Projekte",
+    "about": "Über mich",
+    "contact": "Kontakt",
+    "linkedin": "LinkedIn",
+    "copyright": "THE WHITE CODE · BY ALEKSANDRA BIAŁAS",
+    "location": "Deutschland · Europa",
+    "backToTop": "Nach oben"
+  }
+}

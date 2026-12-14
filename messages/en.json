@@ -1,0 +1,148 @@
+{
+  "Metadata": {
+    "title": "THE WHITE CODE | Independent Technology Studio",
+    "description": "Independent technology studio by Aleksandra Białas. Software development, web applications, automation, integration and secure digital solutions."
+  },
+  "Navbar": {
+    "services": "Services",
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact",
+    "menu": "Menu",
+    "close": "Close"
+  },
+  "Hero": {
+    "eyebrow": "Independent Technology Studio",
+    "location": "Germany / Europe / Worldwide",
+    "headline": "Technology, engineered for what's next.",
+    "description": "We build digital products, intelligent business systems and secure technology that turn complex challenges into meaningful progress.",
+    "primaryCta": "Start a conversation",
+    "secondaryCta": "Explore our expertise",
+    "signature": "Founder & Software Engineer",
+    "visualTitle": "THE WHITE CODE",
+    "visualSubtitle": "DIGITAL INFRASTRUCTURE",
+    "tagline": "Technology with purpose.",
+    "headlineStart": "Technology,",
+    "headlineAccent": "engineered",
+    "headlineEnd": "for what's next."
+  },
+  "Services": {
+    "eyebrow": "What we do",
+    "title": "Digital solutions. Built for your business.",
+    "description": "From the first idea to the finished solution, we combine software engineering with practical thinking and modern technology.",
+    "items": {
+      "websites": {
+        "title": "Websites",
+        "description": "Modern, responsive websites that showcase your brand and turn visitors into customers.",
+        "examples": "Business websites · Landing pages · Portfolio websites"
+      },
+      "applications": {
+        "title": "Web Applications",
+        "description": "Custom web applications that simplify processes, connect information and support everyday business operations.",
+        "examples": "Business applications · Client portals · Internal systems"
+      },
+      "automation": {
+        "title": "Automation & Integration",
+        "description": "Connected systems and automated workflows that reduce repetitive tasks and improve efficiency.",
+        "examples": "API integrations · Workflow automation · System connections"
+      },
+      "data": {
+        "title": "Data & Security",
+        "description": "Clear data solutions and security-focused systems that support better decisions and responsible access management.",
+        "examples": "Dashboards · Data management · IAM · Application Security"
+      }
+    },
+    "ctaTitle": "Have a project in mind?",
+    "ctaDescription": "Let's find the right solution for your business.",
+    "ctaButton": "Book a consultation",
+    "footerNote": "Independent Technology Studio · Germany"
+  },
+  "Projects": {
+    "eyebrow": "Portfolio / 2026—2027",
+    "title": "Selected projects",
+    "titleStart": "Selected",
+    "titleAccent": "projects.",
+    "sectionDescription": "Digital experiences and software concepts exploring the intersection of technology, design and business.",
+    "projectLabel": "PROJECT",
+    "previous": "Previous project",
+    "next": "Next project",
+    "technology": "Technologies",
+    "category": "Category",
+    "showProject": "View project",
+    "status": {
+      "hr": "IN DEVELOPMENT",
+      "lampka": "CONCEPT",
+      "wedding": "IN DEVELOPMENT"
+    },
+    "items": {
+      "hr": {
+        "title": "HR Access Management",
+        "category": "HR Technology",
+        "description": "A concept for a structured HR onboarding and access management system connecting employee processes with role-based access workflows."
+      },
+      "lampka": {
+        "title": "Lampka Beauty",
+        "category": "Beauty & E-Commerce",
+        "description": "A digital brand concept for a beauty business, combining a refined visual identity with a clear and intuitive online experience."
+      },
+      "wedding": {
+        "title": "Andzia Wedding",
+        "category": "Web Experience",
+        "description": "A personalised wedding website concept combining editorial design, event information and an interactive guest experience."
+      }
+    },
+    "preview": {
+      "overview": "Overview",
+      "employees": "Employees",
+      "onboarding": "Onboarding",
+      "access": "Access",
+      "workspace": "Workspace",
+      "administration": "Administration",
+      "peopleOverview": "People overview",
+      "workflowOverview": "Workflow overview",
+      "conceptPreview": "CONCEPT PREVIEW",
+      "employeeOnboarding": "Employee onboarding",
+      "accessManagement": "Access management",
+      "hrProcesses": "HR processes",
+      "about": "About",
+      "services": "Services",
+      "contact": "Contact",
+      "menu": "Menu",
+      "beautyEyebrow": "Beauty is personal",
+      "yourBeauty": "Your beauty.",
+      "yourMoment": "Your moment.",
+      "beautyDescription": "A thoughtful digital experience for a modern beauty brand.",
+      "discoverMore": "Discover more",
+      "ourWedding": "Our wedding",
+      "togetherWithLove": "Together with love",
+      "celebrateWithYou": "We can't wait to celebrate with you."
+    }
+  },
+  "Contact": {
+    "eyebrow": "Contact",
+    "title": "Have an idea or a project?",
+    "headline": "Let's make it happen.",
+    "description": "Tell me what you're working on. Together, we'll explore how technology can move your business forward.",
+    "button": "Discuss your project",
+    "linkedin": "Or connect on LinkedIn",
+    "expertiseTitle": "Areas of expertise",
+    "expertise": {
+      "web": "Websites & Applications",
+      "automation": "Automation & Integration",
+      "data": "Data & Security"
+    },
+    "location": "Germany / Europe",
+    "signature": "By Aleksandra Białas · Founder & Software Engineer"
+  },
+  "Footer": {
+    "description": "Independent Technology Studio",
+    "services": "Services",
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact",
+    "linkedin": "LinkedIn",
+    "copyright": "THE WHITE CODE · BY ALEKSANDRA BIAŁAS",
+    "location": "Germany · Europe",
+    "backToTop": "Back to top"
+  }
+}

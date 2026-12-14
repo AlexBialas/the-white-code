@@ -1,39 +1,28 @@
 "use client";
 
 import { useState } from "react";
+import { useTranslations } from "next-intl";
 
 const projects = [
   {
     number: "01",
-    name: "HR Access Management",
-    category: "HR TECH / APPLICATION",
-    status: "IN DEVELOPMENT",
-    description:
-      "A modern HR platform concept bringing employee onboarding, access management and business workflows into one structured environment.",
+    key: "hr",
     technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
     type: "hr",
   },
   {
     number: "02",
-    name: "Lampka Beauty",
-    category: "BRAND EXPERIENCE / E-COMMERCE",
-    status: "CONCEPT",
-    description:
-      "A refined digital experience for a beauty brand, combining a distinctive visual identity with a clear and intuitive customer journey.",
+    key: "lampka",
     technologies: ["Next.js", "React", "Tailwind CSS"],
     type: "beauty",
   },
   {
     number: "03",
-    name: "Andzia Wedding",
-    category: "DIGITAL EXPERIENCE",
-    status: "IN DEVELOPMENT",
-    description:
-      "A personalized wedding website concept with an editorial visual direction, interactive invitations and thoughtful event details.",
+    key: "wedding",
     technologies: ["Next.js", "Framer Motion", "TypeScript"],
     type: "wedding",
   },
-];
+] as const;
 
 function BrowserFrame({
   children,
@@ -64,7 +53,22 @@ function BrowserFrame({
 }
 
 function ProjectPreview({ type }: { type: string }) {
+  const t = useTranslations("Projects.preview");
+
   if (type === "hr") {
+    const menuItems = [
+      "overview",
+      "employees",
+      "onboarding",
+      "access",
+    ] as const;
+
+    const workflows = [
+      "employeeOnboarding",
+      "accessManagement",
+      "hrProcesses",
+    ] as const;
+
     return (
       <BrowserFrame label="hr-management.app">
         <div className="grid min-h-[330px] grid-cols-[105px_1fr] sm:min-h-[440px] sm:grid-cols-[155px_1fr]">
@@ -74,25 +78,28 @@ function ProjectPreview({ type }: { type: string }) {
             </div>
 
             <div className="space-y-5">
-              {["Overview", "Employees", "Onboarding", "Access"].map(
-                (item, index) => (
-                  <div
-                    key={item}
-                    className={`text-[9px] sm:text-[11px] ${
-                      index === 0
-                        ? "font-semibold text-[#252720]"
-                        : "text-[#aaa9a1]"
-                    }`}
-                  >
-                    {item}
-                  </div>
-                )
-              )}
+              {menuItems.map((item, index) => (
+                <div
+                  key={item}
+                  className={`text-[9px] sm:text-[11px] ${
+                    index === 0
+                      ? "font-semibold text-[#252720]"
+                      : "text-[#aaa9a1]"
+                  }`}
+                >
+                  {t(item)}
+                </div>
+              ))}
             </div>
 
             <div className="mt-16 border-t border-[#e9e8e2] pt-5">
-              <span className="text-[8px] text-[#aaa9a1]">WORKSPACE</span>
-              <p className="mt-2 text-[9px] text-[#77766e]">Administration</p>
+              <span className="text-[8px] text-[#aaa9a1]">
+                {t("workspace")}
+              </span>
+
+              <p className="mt-2 text-[9px] text-[#77766e]">
+                {t("administration")}
+              </p>
             </div>
           </aside>
 
@@ -100,10 +107,11 @@ function ProjectPreview({ type }: { type: string }) {
             <div className="flex items-center justify-between">
               <div>
                 <span className="text-[8px] uppercase tracking-wider text-[#aaa9a1]">
-                  Workspace / Overview
+                  {t("workspace")} / {t("overview")}
                 </span>
+
                 <h3 className="mt-2 text-lg font-semibold tracking-tight text-[#252720] sm:text-2xl">
-                  People overview
+                  {t("peopleOverview")}
                 </h3>
               </div>
 
@@ -113,12 +121,13 @@ function ProjectPreview({ type }: { type: string }) {
             </div>
 
             <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3">
-              {["Employees", "Onboarding", "Access"].map((item) => (
+              {(["employees", "onboarding", "access"] as const).map((item) => (
                 <div
                   key={item}
                   className="rounded-lg border border-[#eeede8] p-3 sm:p-4"
                 >
-                  <span className="text-[8px] text-[#aaa9a1]">{item}</span>
+                  <span className="text-[8px] text-[#aaa9a1]">{t(item)}</span>
+
                   <div className="mt-3 h-2 w-12 rounded bg-[#deddd7]" />
                 </div>
               ))}
@@ -127,19 +136,16 @@ function ProjectPreview({ type }: { type: string }) {
             <div className="mt-5 rounded-lg border border-[#eeede8] p-4 sm:p-5">
               <div className="flex items-center justify-between">
                 <span className="text-[10px] font-semibold text-[#34342e]">
-                  Workflow overview
+                  {t("workflowOverview")}
                 </span>
+
                 <span className="text-[8px] text-[#aaa9a1]">
-                  CONCEPT PREVIEW
+                  {t("conceptPreview")}
                 </span>
               </div>
 
               <div className="mt-7 space-y-4">
-                {[
-                  "Employee onboarding",
-                  "Access management",
-                  "HR processes",
-                ].map((item, index) => (
+                {workflows.map((item, index) => (
                   <div
                     key={item}
                     className="flex items-center gap-3 border-b border-[#f0efe9] pb-3 last:border-0"
@@ -147,8 +153,9 @@ function ProjectPreview({ type }: { type: string }) {
                     <span className="flex h-7 w-7 items-center justify-center rounded-md bg-[#f0efe8] text-[9px] text-[#8b795b]">
                       0{index + 1}
                     </span>
+
                     <span className="text-[9px] text-[#66655e] sm:text-[11px]">
-                      {item}
+                      {t(item)}
                     </span>
                   </div>
                 ))}
@@ -170,40 +177,42 @@ function ProjectPreview({ type }: { type: string }) {
             </span>
 
             <div className="hidden gap-7 text-[8px] uppercase tracking-wider text-[#776e63] sm:flex">
-              <span>About</span>
-              <span>Services</span>
-              <span>Contact</span>
+              <span>{t("about")}</span>
+              <span>{t("services")}</span>
+              <span>{t("contact")}</span>
             </div>
 
             <span className="text-[8px] uppercase tracking-wider text-[#776e63]">
-              Menu
+              {t("menu")}
             </span>
           </div>
 
           <div className="grid flex-1 items-center gap-4 p-6 sm:grid-cols-[1fr_0.8fr] sm:p-10">
             <div className="relative z-10 py-5">
               <span className="text-[8px] uppercase tracking-[0.3em] text-[#958475]">
-                Beauty is personal
+                {t("beautyEyebrow")}
               </span>
 
               <h3 className="mt-5 font-serif text-5xl leading-[0.95] tracking-[-0.06em] text-[#55463c] sm:text-7xl">
-                Your beauty.
+                {t("yourBeauty")}
                 <br />
-                <span className="italic">Your moment.</span>
+                <span className="italic">{t("yourMoment")}</span>
               </h3>
 
               <p className="mt-6 max-w-xs text-[10px] leading-6 text-[#82766a]">
-                A thoughtful digital experience for a modern beauty brand.
+                {t("beautyDescription")}
               </p>
 
               <div className="mt-7 inline-flex border-b border-[#958475] pb-2 text-[8px] uppercase tracking-[0.2em] text-[#66574b]">
-                Discover more ↗
+                {t("discoverMore")} ↗
               </div>
             </div>
 
             <div className="relative hidden h-[280px] overflow-hidden rounded-t-full bg-[#d6c6b7] sm:block">
               <div className="absolute left-1/2 top-1/2 h-48 w-48 -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/50" />
+
               <div className="absolute left-1/2 top-1/2 h-36 w-36 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#eeeae4]/60" />
+
               <span className="absolute bottom-8 left-0 right-0 text-center font-serif text-3xl italic text-[#66574b]">
                 lampka.
               </span>
@@ -223,11 +232,11 @@ function ProjectPreview({ type }: { type: string }) {
           </span>
 
           <span className="text-[8px] uppercase tracking-[0.2em] text-[#8d806e]">
-            Our wedding
+            {t("ourWedding")}
           </span>
 
           <span className="text-[8px] uppercase tracking-wider text-[#8d806e]">
-            Menu
+            {t("menu")}
           </span>
         </div>
 
@@ -236,7 +245,7 @@ function ProjectPreview({ type }: { type: string }) {
 
           <div className="relative z-10">
             <span className="font-serif text-sm italic text-[#a99570]">
-              Together with love
+              {t("togetherWithLove")}
             </span>
 
             <h3 className="mt-5 font-serif text-6xl tracking-[-0.07em] text-[#51463c] sm:text-8xl">
@@ -250,7 +259,7 @@ function ProjectPreview({ type }: { type: string }) {
             </p>
 
             <p className="mt-8 font-serif text-sm italic text-[#8d806e]">
-              We can&apos;t wait to celebrate with you.
+              {t("celebrateWithYou")}
             </p>
           </div>
         </div>
@@ -261,6 +270,9 @@ function ProjectPreview({ type }: { type: string }) {
 
 export default function Projects() {
   const [activeIndex, setActiveIndex] = useState(0);
+
+  const t = useTranslations("Projects");
+
   const project = projects[activeIndex];
 
   const previous = () => {
@@ -286,21 +298,24 @@ export default function Projects() {
           <div>
             <div className="mb-6 flex items-center gap-3">
               <span className="h-px w-8 bg-[#a99570]" />
+
               <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#8b795b]">
-                Portfolio / 2026—2027
+                {t("eyebrow")}
               </span>
             </div>
 
             <h2 className="text-[clamp(3.2rem,7vw,7rem)] font-semibold leading-[0.92] tracking-[-0.075em]">
-              Selected
+              {t("titleStart")}
               <br />
-              <span className="font-normal text-[#a99570]">projects.</span>
+
+              <span className="font-normal text-[#a99570]">
+                {t("titleAccent")}
+              </span>
             </h2>
           </div>
 
           <p className="max-w-sm text-sm leading-7 text-[#77736a]">
-            Digital experiences and software concepts exploring the intersection
-            of technology, design and business.
+            {t("sectionDescription")}
           </p>
         </div>
 
@@ -317,31 +332,31 @@ export default function Projects() {
           <div>
             <div className="flex items-center justify-between border-b border-[#191917]/15 pb-5">
               <span className="text-[10px] font-semibold tracking-[0.16em] text-[#a99570]">
-                PROJECT {project.number}
+                {t("projectLabel")} {project.number}
               </span>
 
               <span className="rounded-full border border-[#a99570]/40 px-3 py-1.5 text-[8px] font-semibold tracking-wider text-[#8b795b]">
-                {project.status}
+                {t(`status.${project.key}`)}
               </span>
             </div>
 
             <div className="py-8">
               <span className="text-[9px] font-semibold uppercase tracking-[0.18em] text-[#99958b]">
-                {project.category}
+                {t(`items.${project.key}.category`)}
               </span>
 
               <h3 className="mt-4 text-4xl font-semibold leading-[1.05] tracking-[-0.06em] sm:text-5xl">
-                {project.name}
+                {t(`items.${project.key}.title`)}
               </h3>
 
               <p className="mt-6 text-sm leading-7 text-[#77736a]">
-                {project.description}
+                {t(`items.${project.key}.description`)}
               </p>
             </div>
 
             <div className="border-t border-[#191917]/15 pt-6">
               <span className="text-[9px] font-semibold uppercase tracking-[0.18em] text-[#99958b]">
-                Technology
+                {t("technology")}
               </span>
 
               <div className="mt-4 flex flex-wrap gap-2">
@@ -364,7 +379,7 @@ export default function Projects() {
                     key={item.number}
                     type="button"
                     onClick={() => setActiveIndex(index)}
-                    aria-label={`Show project ${item.number}`}
+                    aria-label={`${t("showProject")} ${item.number}`}
                     aria-current={activeIndex === index ? "true" : undefined}
                     className={`h-1.5 rounded-full transition-all duration-300 ${
                       activeIndex === index
@@ -379,7 +394,7 @@ export default function Projects() {
                 <button
                   type="button"
                   onClick={previous}
-                  aria-label="Previous project"
+                  aria-label={t("previous")}
                   className="flex h-11 w-11 items-center justify-center rounded-full border border-[#d7d5ce] text-lg transition-all hover:border-[#191917] hover:bg-[#191917] hover:text-white"
                 >
                   ←
@@ -388,8 +403,8 @@ export default function Projects() {
                 <button
                   type="button"
                   onClick={next}
-                  aria-label="Next project"
-                  className="flex h-11 w-11 items-center justify-center rounded-full border border-[#191917] bg-[#191917] text-lg text-white transition-all hover:bg-[#a99570] hover:border-[#a99570]"
+                  aria-label={t("next")}
+                  className="flex h-11 w-11 items-center justify-center rounded-full border border-[#191917] bg-[#191917] text-lg text-white transition-all hover:border-[#a99570] hover:bg-[#a99570]"
                 >
                   →
                 </button>

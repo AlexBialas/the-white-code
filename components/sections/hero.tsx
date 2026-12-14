@@ -1,4 +1,5 @@
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 
 function ArchitectureVisual() {
   return (
@@ -219,7 +220,6 @@ function ArchitectureVisual() {
       </div>
 
       {/* SUBTLE TECHNICAL LABELS */}
-
       <span className="absolute bottom-[8%] left-[8%] font-mono text-[8px] tracking-widest text-[#a99570]/65">
         DIGITAL INFRASTRUCTURE
       </span>
@@ -228,6 +228,8 @@ function ArchitectureVisual() {
 }
 
 export default function Hero() {
+  const t = useTranslations("Hero");
+
   return (
     <section
       id="home"
@@ -247,12 +249,12 @@ export default function Hero() {
             <span className="h-px w-9 bg-[#a99570]" />
 
             <span className="text-[9px] font-semibold uppercase tracking-[0.25em] text-[#77736a] sm:text-[10px]">
-              Independent Technology Studio
+              {t("eyebrow")}
             </span>
           </div>
 
           <span className="hidden text-[9px] uppercase tracking-[0.2em] text-[#99958b] sm:block">
-            Germany / Europe / Worldwide
+            {t("location")}
           </span>
         </div>
 
@@ -261,22 +263,21 @@ export default function Hero() {
           {/* LEFT SIDE */}
           <div className="relative z-10 py-5 lg:py-12">
             <p className="mb-7 text-[10px] font-semibold uppercase tracking-[0.28em] text-[#a18c65]">
-              Technology with purpose.
+              {t("tagline")}
             </p>
 
             <h1 className="max-w-[720px] text-[clamp(3rem,6.2vw,6.7rem)] font-medium leading-[0.96] tracking-[-0.075em]">
-              Technology,
+              {t("headlineStart")}
               <br />
               <span className="font-serif font-normal italic text-[#a99570]">
-                engineered
+                {t("headlineAccent")}
               </span>
               <br />
-              for what&apos;s next.
+              {t("headlineEnd")}
             </h1>
 
             <p className="mt-8 max-w-[440px] text-sm leading-7 text-[#77736a] sm:text-base sm:leading-8">
-              We build digital products, intelligent business systems and secure
-              technology that turn complex challenges into meaningful progress.
+              {t("description")}
             </p>
 
             {/* CTA */}
@@ -286,7 +287,7 @@ export default function Hero() {
                 className="group inline-flex min-h-[60px] items-center justify-between gap-8 border border-[#191917] bg-[#191917] px-7 py-4 text-white transition-all duration-300 hover:border-[#a99570] hover:bg-[#a99570]"
               >
                 <span className="text-[11px] font-bold uppercase tracking-[0.12em] text-white">
-                  Start a conversation
+                  {t("primaryCta")}
                 </span>
 
                 <span className="text-xl text-[#c8b99a] transition-transform duration-300 group-hover:translate-x-1">
@@ -298,7 +299,8 @@ export default function Hero() {
                 href="#services"
                 className="group inline-flex items-center gap-3 py-4 text-[10px] font-semibold uppercase tracking-[0.13em] text-[#55534c] transition-colors hover:text-[#a99570]"
               >
-                Explore our expertise
+                {t("secondaryCta")}
+
                 <span className="transition-transform duration-300 group-hover:translate-x-2">
                   →
                 </span>
@@ -317,7 +319,7 @@ export default function Hero() {
                 </span>
 
                 <span className="mt-1 block text-[8px] uppercase tracking-[0.2em] text-[#99958b]">
-                  Founder & Software Engineer
+                  {t("signature")}
                 </span>
               </div>
             </div>

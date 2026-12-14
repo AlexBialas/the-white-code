@@ -1,13 +1,15 @@
-import Link from "next/link";
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 
 const footerLinks = [
-  { label: "Services", href: "#services" },
-  { label: "Projects", href: "#projects" },
-  { label: "About", href: "#about" },
-  { label: "Contact", href: "#contact" },
-];
+  { key: "services", href: "#services" },
+  { key: "projects", href: "#projects" },
+  { key: "contact", href: "#contact" },
+] as const;
 
 export default function Footer() {
+  const t = useTranslations("Footer");
+
   return (
     <footer className="bg-[#191917] px-6 py-10 text-[#f4f3ef] sm:px-10 lg:px-16">
       <div className="mx-auto max-w-[1400px]">
@@ -21,7 +23,7 @@ export default function Footer() {
             </span>
 
             <span className="mt-1 text-[8px] uppercase tracking-[0.3em] text-white/40">
-              Independent Technology Studio
+              {t("description")}
             </span>
           </Link>
 
@@ -34,7 +36,7 @@ export default function Footer() {
                     href={link.href}
                     className="text-xs text-white/55 transition-colors duration-300 hover:text-[#c8b99a]"
                   >
-                    {link.label}
+                    {t(link.key)}
                   </Link>
                 </li>
               ))}
@@ -48,7 +50,7 @@ export default function Footer() {
             rel="noopener noreferrer"
             className="inline-flex w-fit items-center gap-2 text-xs text-white/55 transition-colors duration-300 hover:text-[#c8b99a]"
           >
-            LinkedIn
+            {t("linkedin")}
             <span className="text-[#a99570]">↗</span>
           </a>
         </div>
@@ -56,18 +58,18 @@ export default function Footer() {
         {/* BOTTOM BAR */}
         <div className="flex flex-col justify-between gap-4 pt-6 sm:flex-row sm:items-center">
           <span className="text-[9px] uppercase tracking-[0.16em] text-white/35">
-            © 2026 THE WHITE CODE · BY ALEKSANDRA BIAŁAS
+            © 2026 {t("copyright")}
           </span>
 
           <span className="text-[9px] uppercase tracking-[0.16em] text-white/35">
-            Germany · Europe
+            {t("location")}
           </span>
 
           <Link
             href="#"
             className="w-fit text-[9px] uppercase tracking-[0.16em] text-white/45 transition-colors hover:text-[#c8b99a]"
           >
-            Back to top ↑
+            {t("backToTop")} ↑
           </Link>
         </div>
       </div>
